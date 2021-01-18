@@ -1,6 +1,6 @@
 Welcome to the ArknightsAPI wiki!
 
-**欢迎使用Angelina明日方舟主题QQ机器人。**
+**欢迎使用明日方舟主题QQ机器人。**
 
 本项目中的具体实现功能详情，我将在本wiki中，将所有实现的功能进行详细的描述。
 
