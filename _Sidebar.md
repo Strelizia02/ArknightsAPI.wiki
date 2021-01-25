@@ -34,3 +34,6 @@
 
 [B站动态](https://github.com/Strelizia02/ArknightsAPI/wiki/B%E7%AB%99%E5%8A%A8%E6%80%81)
 
+# 其他功能
+
+[其他功能]https://github.com/Strelizia02/ArknightsAPI/wiki/%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD
