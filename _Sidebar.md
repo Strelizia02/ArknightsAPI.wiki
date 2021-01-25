@@ -36,4 +36,4 @@
 
 # 其他功能
 
-[其他功能]https://github.com/Strelizia02/ArknightsAPI/wiki/%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD
+[其他功能](https://github.com/Strelizia02/ArknightsAPI/wiki/%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD)
